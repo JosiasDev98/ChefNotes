@@ -67,13 +67,6 @@ app/src/main/
 
 ---
 
-## 📄 Documentação de Regras de Negócio
-
-Conforme exigido nos critérios de avaliação da disciplina, todas as **Regras de Negócio (RN01 a RN08)**, **Requisitos Funcionais (RF01 a RF07)** e o **Dicionário de Dados SQLite** estão documentados separadamente no arquivo:
-* `Regras_de_Negocio_ChefNotes.docx`
-
----
-
 ## 🚀 Como Executar o Projeto
 
 1. Clone este repositório:
